@@ -2,7 +2,7 @@
 
 AI engineer building reliable AI systems.
 
-I started with AI workflows in n8n, got hooked, then learned Python to build my own apps.
+I started with AI workflows in n8n, got hooked, then learned Python to build my own AI apps.
 
 ### How I work
 
