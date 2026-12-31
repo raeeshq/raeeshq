@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hey, I’m Raees 👋
 
-<!--
-**raeeshq/raeeshq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer building reliable AI systems.
 
-Here are some ideas to get you started:
+I started with AI workflows in n8n, got hooked, then learned Python to build my own apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### How I work
+
+1. **Understand** what the problem actually needs.
+2. **Define** what “good” looks like and write evals for it.
+3. **Build**, test and fix until it holds up.
+4. **Ship** it and keep watching how it performs.
+
+### Building something with AI?
+
+I’d love to hear about it.
+
+**[See my work →](https://raees.digital/)**  ·  **[Let’s talk →](mailto:raeesatwork@gmail.com)**
